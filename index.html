@@ -1,0 +1,1683 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Turpati Pranit — Portfolio</title>
+  <meta name="description" content="Turpati Pranit — UI/UX Designer & Graphic Designer" />
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&family=Merriweather:wght@300;400;700;900&display=swap" rel="stylesheet">
+
+  <style>
+    :root{
+      --bg:#ffffff;
+      --muted:#2b0c0c;
+      --accent:#5b2cff;
+      --text:#241515;
+      --card:#fafafa;
+      --glass: rgba(255,255,255,0.7);
+      --radius:16px;
+      --maxw:1100px;
+    }
+
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{
+      margin:0; font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,"Helvetica Neue",Arial;
+      color:var(--text); background:var(--bg); -webkit-font-smoothing:antialiased;
+      line-height:1.6;
+    }
+     body {
+            background: linear-gradient(135deg,#ffffff, #ffffff, #ffffff);
+            background-size: 300% 300%;
+            animation: gradientMove 12s ease infinite;
+            color: #2b0c0c;
+        }
+
+    /* container */
+    .wrap{max-width:var(--maxw); margin:0 auto; padding:28px;}
+
+    /* NAVBAR */
+    header.site-header{
+      position:sticky; top:0; z-index:1200;
+      backdrop-filter: blur(6px);
+      background: linear-gradient(180deg, rgba(255,255,255,0.85), rgba(255,255,255,0.6));
+      border-bottom:1px solid #eee;
+    }
+    .nav-inner{display:flex;align-items:center;justify-content:space-between;gap:20px;max-width:var(--maxw);margin:0 auto;padding:14px 20px;}
+    .brand{font-weight:800;letter-spacing:1px}
+    nav.desktop {display:flex; gap:18px; align-items:center;}
+    nav.desktop a{color:var(--text); text-decoration:none; font-weight:600; padding:8px 10px;border-radius:8px}
+    nav.desktop a:hover{background:var(--card)}
+    .cta-resume{background:#e5dfdf var(--text); color:#e7eeff; padding:8px 14px; border-radius:8px; text-decoration:none; font-weight:700}
+    /* mobile menu */
+    .hamburger{display:none;border:0;background:transparent;padding:8px;font-size:20px}
+    .mobile-nav{display:none; padding:12px 20px; border-top:1px solid #eee;}
+
+    /* HERO */
+    /* MAIN HERO SECTION */
+.hero {
+    width: 100%;
+    max-width: 1300px;
+    margin: 80px auto;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+}
+
+/* LEFT SECTION */
+.hero-left {
+    flex: 1;
+}
+
+/* ROLE TAG */
+.tag {
+    background: #eef2ff;
+    color: #4c58ff;
+    padding: 8px 18px;
+    border-radius: 20px;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+/* HEADING */
+.hero-left h1 {
+    font-size: 58px;
+    font-weight: 700;
+    margin: 20px 0 10px;
+    line-height: 1.2;
+}
+
+.hero-left h1 span {
+    color: #4c5eff;
+}
+
+/* SUBTEXT */
+.hero-left p {
+    font-size: 18px;
+    color: #555;
+    max-width: 500px;
+}
+
+/* BUTTONS */
+.hero-buttons {
+    margin-top: 25px;
+    display: flex;
+    gap: 15px;
+}
+
+.btn {
+    padding: 12px 25px;
+    border-radius: 10px;
+    font-weight: 600;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.btn.primary {
+    background: #2957ff;
+    color: white;
+}
+
+.btn.secondary {
+    background: white;
+    border: 1px solid #ddd;
+    color: #333;
+}
+
+/* STATS */
+.stats {
+    margin-top: 40px;
+    display: flex;
+    gap: 50px;
+}
+
+.stat-box h3 {
+    font-size: 30px;
+    font-weight: 800;
+}
+
+.stat-box p {
+    margin-top: -5px;
+    color: #666;
+}
+
+/* Passion color */
+.passion {
+    color: #ff6b5c;
+}
+
+/* RIGHT SECTION */
+.hero-right {
+    position: relative;
+    flex: 1;
+    display: flex;
+    justify-content: center;
+}
+
+/* PROFILE IMAGE WITH GLOW */
+.profile-wrapper {
+    width: 380px;
+    height: 380px;
+    border-radius: 50%;
+    padding: 8px;
+    background: radial-gradient(circle at center, #e0e0ff, #b3b3ff50, transparent);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.profile-wrapper img {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+/* INTERNSHIP BADGE */
+.badge {
+    position: absolute;
+    bottom: 20px;
+    right: 20px;
+    background: white;
+    padding: 12px 18px;
+    border-radius: 15px;
+    box-shadow: 0px 4px 15px rgba(0,0,0,0.1);
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.initials {
+    background: #2957ff;
+    color: white;
+    padding: 10px 14px;
+    border-radius: 12px;
+    font-weight: 700;
+}
+
+.badge-text span {
+    font-size: 13px;
+    color: #555;
+}
+
+.badge-text p {
+    margin: 0;
+    font-size: 15px;
+    font-weight: 600;
+    color: #2a59ff;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+    .hero {
+        flex-direction: column-reverse;
+        text-align: center;
+    }
+
+    .hero-left {
+        text-align: center;
+    }
+
+    .stats {
+        justify-content: center;
+    }
+
+    .hero-buttons {
+        justify-content: center;
+    }
+
+    .badge {
+        position: relative;
+        margin-top: 15px;
+    }
+}
+
+
+    /* ABOUT */
+    /* SECTION WRAPPER */
+.about-section {
+    width: 90%;
+    max-width: 1200px;
+    margin: 80px auto;
+}
+
+/* TOP SMALL TITLE */
+.about-top {
+    text-align: center;
+    color: #070708;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+    font-size: 20px;
+    font-weight: 700;
+}
+
+/* MAIN TITLE */
+.about-title {
+    text-align: center;
+    font-size: 34px;
+    font-weight: 700;
+    margin-bottom: 40px;
+}
+
+.about-title span {
+    background: linear-gradient(90deg, #2957ff, #8d4eff);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+/* GRID LAYOUT */
+.about-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+}
+
+/* LEFT SIDE TEXT */
+.about-left p {
+    margin-bottom: 20px;
+    font-size: 17px;
+    color: #444;
+    line-height: 1.6;
+}
+
+.about-left .highlight {
+    color: #ff6b5c;
+    font-weight: 600;
+}
+
+/* BUTTON UNDER TEXT */
+.open-btn {
+    display: inline-block;
+    margin-top: 10px;
+    background: #eef2ff;
+    padding: 12px 20px;
+    border-radius: 25px;
+    color: #3155ff;
+    font-weight: 600;
+    font-size: 15px;
+    text-decoration: none;
+}
+
+/* RIGHT CARDS GRID */
+.about-right {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+/* INDIVIDUAL CARD */
+.card {
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 18px;
+    box-shadow: 0px 3px 18px rgba(0,0,0,0.10);
+    transition: 0.25s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0px 8px 25px rgba(0,0,0,0.12);
+}
+
+/* ICON */
+.card-icon {
+    width: 50px;
+    height: 50px;
+    border-radius: 12px;
+    background: #eef1ff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 15px;
+}
+
+.card-icon i {
+    font-size: 25px;
+    color: #3155ff;
+}
+
+/* CARD TEXT */
+.card h3 {
+    font-size: 18px;
+    margin-bottom: 5px;
+}
+
+.card p {
+    font-size: 14px;
+    color: #666;
+}
+
+/* MOBILE RESPONSIVE */
+@media (max-width: 850px) {
+    .about-container {
+        grid-template-columns: 1fr;
+    }
+
+    .about-right {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media (max-width: 600px) {
+    .about-right {
+        grid-template-columns: 1fr;
+    }
+
+    .about-title {
+        font-size: 32px;
+    }
+}
+
+
+    /* EDUCATION (2 top + 1 centered) */
+
+    /* MAIN SECTION */
+.education-section {
+    width: 90%;
+    max-width: 1100px;
+    margin: 80px auto;
+}
+
+/* TOP TEXT */
+.edu-top {
+    text-align: center;
+    letter-spacing: 2px;
+    color: #2b0c0c;
+    font-size: 20px;
+    font-weight: 700;
+}
+
+/* MAIN HEADING */
+.edu-title {
+    text-align: center;
+    font-size: 42px;
+    font-weight: 700;
+    margin: 10px 0 40px;
+}
+
+.edu-title span {
+    background: linear-gradient(90deg, #2965ff, #8358ff);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+/* CARD WRAPPER */
+.edu-card {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+/* EACH EDUCATION ITEM */
+.edu-item {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    background: #fff;
+    padding: 25px;
+    border-radius: 20px;
+    box-shadow: 0 4px 18px rgba(0,0,0,0.08);
+    border: 1px solid #e5e7eb;
+    position: relative;
+}
+
+/* LEFT ICON BOX */
+.edu-icon {
+    width: 65px;
+    height: 65px;
+    border-radius: 15px;
+    background: #3155ff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.edu-icon i {
+    color: white;
+    font-size: 30px;
+}
+
+/* Purple icon variant */
+.edu-icon.purple {
+    background: #8a45ff;
+}
+
+/* DETAILS */
+.edu-details h3 {
+    font-size: 20px;
+    margin-bottom: 5px;
+    color: #1f1f1f;
+}
+
+.edu-details p {
+    margin: 3px 0;
+    color: #555;
+    font-size: 15px;
+}
+
+.cgpa span {
+    font-weight: 700;
+    color: #2965ff;
+}
+
+/* YEAR BADGE */
+.edu-year {
+    position: absolute;
+    right: 20px;
+    top: 20px;
+    background: #eef2ff;
+    color: #3155ff;
+    padding: 6px 18px;
+    border-radius: 20px;
+    font-weight: 600;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .edu-item {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 25px;
+    }
+
+    .edu-year {
+        position: relative;
+        right: 0;
+        top: 0;
+        margin-top: 10px;
+        align-self: flex-end;
+    }
+}
+
+
+    /* SECTION WRAPPER */
+.skills-section {
+    width: 90%;
+    max-width: 1200px;
+    margin: 80px auto;
+    text-align: center;
+}
+
+.skills-top {
+    letter-spacing: 2px;
+    color: #070708;
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.skills-title {
+    font-size: 42px;
+    font-weight: 700;
+    margin: 10px 0 10px;
+}
+
+.skills-title span {
+    background: linear-gradient(90deg, #2d5bff, #8d4eff);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.skills-subtext {
+    font-size: 16px;
+    color: #6f6f6f;
+    margin-bottom: 40px;
+}
+
+/* GRID OF CARDS */
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+
+/* INDIVIDUAL SKILL CARD */
+.skill-card {
+    background: #ffffff;
+    border-radius: 18px;
+    padding: 35px 20px;
+    box-shadow: 0 4px 16px rgba(0,0,0,0.08);
+    transition: 0.25s ease;
+}
+
+.skill-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.12);
+}
+
+/* ICON WRAPPER */
+.icon {
+    width: 60px;
+    height: 60px;
+    border-radius: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 15px;
+}
+
+.icon i {
+    color: white;
+    font-size: 26px;
+}
+
+/* COLOR STYLES */
+.blue { background: #2d5bff; }
+.purple { background: #a45bff; }
+.orange { background: #ff8b3d; }
+.pink { background: #ff4fb9; }
+.cyan { background: #23c3ff; }
+.yellow { background: #ff9d1b; }
+.green { background: #24c08b; }
+
+/* SKILL TEXT */
+.skill-card p {
+    margin-top: 10px;
+    font-size: 15px;
+    color: #333;
+    font-weight: 600;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+    .skills-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .skills-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .skills-title {
+        font-size: 32px;
+    }
+}
+
+    /* PROJECTS */
+/* SECTION */
+.projects-section {
+    width: 90%;
+    max-width: 1300px;
+    margin: 80px auto;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 40px;
+    font-weight: 700;
+    margin-bottom: 50px;
+    color: #222;
+}
+
+/* GRID LAYOUT */
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 35px;
+}
+
+/* PROJECT CARD */
+.project-card {
+    background: #fff;
+    padding: 25px;
+    border-radius: 20px;
+    box-shadow: 0px 5px 20px rgba(0,0,0,0.08);
+    text-align: center;
+    transition: 0.35s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.project-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.12);
+}
+
+/* IMAGE CONTAINER */
+.project-image {
+    width: 100%;
+    padding: 25px;
+    background: #dfcbf5;
+    border-radius: 18px;
+    margin-bottom: 20px;
+}
+
+.project-image img {
+    width: 100%;
+    border-radius: 12px;
+}
+
+/* COLOR BACKGROUNDS */
+.pink-bg { background: #ffe7e7; }
+.green-bg { background: #e6ffed; }
+.blue-bg { background: #e5ebff; }
+.coming-bg {
+    background: #1e1e1e;
+    color: #fff;
+    height: 220px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 18px;
+}
+
+/* COMING SOON TEXT */
+.soon-text {
+    font-size: 28px;
+    font-weight: 700;
+    opacity: 0.65;
+}
+
+/* PROJECT TEXT */
+.project-card h3 {
+    font-size: 20px;
+    font-weight: 700;
+    margin-bottom: 10px;
+    color: #222;
+}
+
+.project-card p {
+    font-size: 15px;
+    color: #555;
+    line-height: 1.6;
+}
+
+/* COMING SOON STYLING */
+.come-soon {
+    opacity: 0.6;
+}
+
+/* RESPONSIVE */
+@media (max-width: 600px) {
+    .section-title {
+        font-size: 32px;
+    }
+
+    .project-card {
+        padding: 20px;
+    }
+}
+/* MAIN SECTION */
+.services-section {
+    width: 90%;
+    max-width: 1200px;
+    margin: 80px auto;
+    text-align: center;
+}
+
+/* TOP SMALL TITLE */
+.services-top {
+    letter-spacing: 2px;
+    font-size: 20px;
+    font-weight: 700;
+    color: #2b0c0c;
+}
+
+/* MAIN TITLE */
+.services-title {
+    font-size: 42px;
+    font-weight: 700;
+    margin: 10px 0;
+    color: #1a1a1a;
+}
+
+.services-title span {
+    background: linear-gradient(90deg, #2965ff, #8358ff);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+/* SUBTEXT */
+.services-subtext {
+    margin-bottom: 50px;
+    font-size: 16px;
+    color: #6a6a6a;
+}
+
+/* GRID */
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+
+/* CARD */
+.service-card {
+    background: #fff;
+    padding: 28px;
+    border-radius: 18px;
+    box-shadow: 0px 4px 18px rgba(0,0,0,0.08);
+    border: 1px solid #e7e9ee;
+    transition: 0.3s ease;
+}
+
+.service-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0px 8px 25px rgba(0,0,0,0.12);
+}
+
+/* ICON BOX */
+.service-icon {
+    width: 55px;
+    height: 55px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 15px;
+}
+
+.service-icon i {
+    color: #fff;
+    font-size: 26px;
+}
+
+/* COLORS */
+.blue { background: #2965ff; }
+.purple { background: #a45bff; }
+.orange { background: #ff865c; }
+.green { background: #16c27a; }
+
+/* CARD TEXT */
+.service-card h3 {
+    font-size: 20px;
+    margin-bottom: 10px;
+    color: #1f1f1f;
+}
+
+.service-card p {
+    font-size: 15px;
+    color: #5d5d5d;
+    line-height: 1.6;
+}
+
+/* RESPONSIVE */
+@media (max-width: 950px) {
+    .services-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 550px) {
+    .services-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .services-title {
+        font-size: 32px;
+    }
+}
+
+/* SECTION */
+.achievements-section {
+    width: 90%;
+    max-width: 1200px;
+    margin: 80px auto;
+    text-align: center;
+}
+
+.ach-title {
+    font-size: 40px;
+    font-weight: 700;
+    color: #222;
+}
+
+.ach-subtitle {
+    font-size: 16px;
+    color: #6a6a6a;
+    margin-bottom: 50px;
+}
+
+/* GRID */
+.ach-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 35px;
+}
+
+/* CARD */
+.ach-card {
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 20px;
+    box-shadow: 0px 6px 20px rgba(0,0,0,0.08);
+    transition: 0.3s ease;
+    text-align: center;
+    border: 3px solid transparent;
+    background-clip: padding-box, border-box;
+}
+
+.ach-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0px 12px 30px rgba(0,0,0,0.12);
+    border-image: linear-gradient(45deg, #7c4dff, #00c6ff) 1;
+}
+
+/* IMAGES */
+.ach-img {
+    width: 100%;
+    border-radius: 15px;
+    margin-bottom: 15px;
+    box-shadow: 0px 5px 20px rgba(0,0,0,0.12);
+}
+
+/* TITLE */
+.ach-card h3 {
+    font-size: 20px;
+    margin-bottom: 10px;
+    color: #222;
+    font-weight: 700;
+}
+
+/* DETAILS */
+.ach-card p {
+    color: #555;
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+    .ach-container {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+    /* CONTACT */
+    /* Contact Section */
+/* MAIN CONTAINER */
+.contact-section {
+    width: 90%;
+    max-width: 1300px;
+    margin: 80px auto;
+}
+
+/* TOP TEXT */
+.contact-top {
+    text-align: center;
+    letter-spacing: 2px;
+    color: #2b0c0c;
+    font-size: 20px;
+    font-weight: 700;
+}
+
+/* MAIN TITLE */
+.contact-title {
+    font-size: 48px;
+    font-weight: 700;
+    text-align: center;
+    margin: 10px 0;
+    color: #1a1a1a;
+}
+
+.contact-title span {
+    background: linear-gradient(90deg, #2965ff, #8358ff);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+/* SUBTEXT */
+.contact-subtext {
+    text-align: center;
+    color: #6c6c6c;
+    margin-bottom: 50px;
+    font-size: 17px;
+}
+
+/* GRID LAYOUT */
+.contact-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+}
+
+/* LEFT FORM */
+.contact-form {
+    background: #fff;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+}
+
+.contact-form h3 {
+    font-size: 22px;
+    margin-bottom: 20px;
+    color: #1f1f1f;
+}
+
+/* FORM LABELS + INPUTS */
+.contact-form label {
+    display: block;
+    margin: 15px 0 5px;
+    font-size: 15px;
+    color: #333;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 13px 15px;
+    border-radius: 10px;
+    border: 1px solid #ddd;
+    outline: none;
+    font-size: 15px;
+    background: #fafafa;
+}
+
+.contact-form textarea {
+    height: 130px;
+    resize: none;
+}
+
+/* SEND BUTTON */
+.send-btn {
+    margin-top: 20px;
+    padding: 14px 25px;
+    background: #2965ff;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.send-btn:hover {
+    background: #1d4ed8;
+}
+
+/* RIGHT INFO SECTION */
+.contact-info h3 {
+    font-size: 22px;
+    margin-bottom: 15px;
+    color: #1f1f1f;
+}
+
+.contact-info p {
+    color: #555;
+    line-height: 1.6;
+}
+
+/* INFO CARDS */
+.info-card {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    background: #fff;
+    padding: 18px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.06);
+    margin-top: 20px;
+}
+
+.icon-box {
+    width: 55px;
+    height: 55px;
+    border-radius: 12px;
+    background: #2965ff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.icon-box i {
+    color: white;
+    font-size: 22px;
+}
+
+/* TEXT INSIDE INFO CARD */
+.info-type {
+    font-size: 14px;
+    color: #6f6f6f;
+}
+
+.info-data {
+    font-size: 17px;
+    font-weight: 600;
+    color: #1f1f1f;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+    .contact-container {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+    /* footer */
+    /* Footer styling */
+.footer {
+  width: 100%;
+  padding: 20px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #fff;
+  border-top: 1px solid #e6e6e6;
+  flex-wrap: wrap;
+}
+
+.footer-left {
+  max-width: 70%;
+}
+
+.brand {
+  font-size: 24px;
+  margin: 0;
+  font-weight: 600;
+  color: #333;
+}
+
+.footer-left p {
+  margin: 5px 0 0;
+  color: #555;
+  font-size: 14px;
+}
+
+.footer-right {
+  display: flex;
+  gap: 18px;
+}
+
+.footer-right .icon img {
+  width: 22px;
+  height: 22px;
+  opacity: 0.8;
+  transition: 0.3s ease;
+}
+
+.footer-right .icon img:hover {
+  opacity: 1;
+  transform: scale(1.1);
+}
+
+/* Mobile Responsive */
+@media (max-width: 600px) {
+  .footer {
+    flex-direction: column;
+    text-align: center;
+    gap: 15px;
+  }
+
+  .footer-left {
+    max-width: 100%;
+  }
+}
+
+  </style>
+</head>
+<body>
+
+  <!-- NAV -->
+  <header class="site-header" role="banner">
+    <div class="nav-inner">
+      <div class="brand">Turpati Pranit</div>
+
+      <nav class="desktop" role="navigation" aria-label="Main navigation">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+        <!-- <a class="cta-resume" href="#" id="resumeBtn" download>Resume</a>s -->
+      </nav>
+
+      <button class="hamburger" aria-label="Menu" id="hambBtn">☰</button>
+    </div>
+<!-- ICONS (Remix Icons) -->
+<link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+
+<!-- AOS Animation Library -->
+<link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+  AOS.init();
+</script>
+
+    <div class="mobile-nav" id="mobileNav">
+      <div style="display:flex;flex-direction:column; gap:8px; padding-bottom:14px;">
+        <a href="#home">Home</a>
+        <a href="#projects">Projects</a>
+        <a href="#education">Education</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+        <a class="cta-resume" href="TP_Resume.pdf" style="display:inline-block;margin-top:6px">Resume</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO -->
+ <section id="home" class="hero">
+
+    <!-- LEFT CONTENT -->
+    <div class="hero-left">
+
+        <span class="tag">UI/UX Designer & Graphic Designer</span>
+
+        <h1>Hello, I'm <br><span>Turpati Pranit</span></h1>
+
+        <p>Designing clean, user-friendly digital experiences that blend creativity with functionality</p>
+
+        <div class="hero-buttons">
+            <a href="#" class="btn primary">View My Work</a>
+            <a href="TP_Resume.pdf" class="btn secondary"><i class="ri-download-cloud-2-line"></i> Download Resume</a>
+        </div>
+
+        <div class="stats">
+            <div class="stat-box">
+                <h3>5+</h3>
+                <p>Projects</p>
+            </div>
+            <div class="stat-box">
+                <h3>7+</h3>
+                <p>Tools</p>
+            </div>
+            <div class="stat-box">
+                <h3 class="passion">100%</h3>
+                <p>Passionate</p>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- RIGHT CONTENT -->
+    <div class="hero-right">
+
+        <div class="profile-wrapper">
+            <img src=pp.jpg alt="Profile">
+        </div>
+
+        <div class="badge">
+            <div class="initials">TP</div>
+            <div class="badge-text">
+                <span>Available for</span>
+                <p>Internship</p>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+
+    <!-- ABOUT -->
+  <section id="about" class="about-section">
+
+    <p class="about-top">ABOUT ME</p>
+
+    <h2 class="about-title">
+        Turning Ideas Into <span>Digital Reality</span>
+    </h2>
+
+    <div class="about-container">
+
+        <!-- LEFT TEXT -->
+        <div class="about-left">
+            <p>
+                Creative and detail-oriented <strong>UI/UX Designer</strong> with hands-on experience 
+                designing mobile and web interfaces focused on usability and clean visual design.
+            </p>
+
+            <p>
+                Skilled in <strong>Figma, FigJam, and Canva</strong>, with a passion for transforming 
+                complex ideas into simple, user-friendly solutions. Strong understanding of design 
+                thinking, prototyping, and user research principles.
+            </p>
+
+            <p>
+                Currently seeking a <strong class="highlight">UI/UX internship</strong> or junior 
+                designer position to contribute fresh ideas and grow within a collaborative 
+                design environment.
+            </p>
+
+            <a href="#" class="open-btn">● Open to opportunities</a>
+        </div>
+
+        <!-- RIGHT CARDS -->
+        <div class="about-right">
+
+            <div class="card">
+                <div class="card-icon"><i class="ri-palette-fill"></i></div>
+                <h3>UI/UX Designer</h3>
+                <p>Crafting intuitive interfaces</p>
+            </div>
+
+            <div class="card">
+                <div class="card-icon"><i class="ri-sparkling-fill"></i></div>
+                <h3>Graphic Designer</h3>
+                <p>Visual storytelling expert</p>
+            </div>
+
+            <div class="card">
+                <div class="card-icon"><i class="ri-lightbulb-flash-fill"></i></div>
+                <h3>Figma Specialist</h3>
+                <p>Prototyping & wireframing</p>
+            </div>
+
+            <div class="card">
+                <div class="card-icon"><i class="ri-team-fill"></i></div>
+                <h3>User Research</h3>
+                <p>Understanding user needs</p>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+    <!-- EDUCATION 2 + 1 layout -->
+ <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+
+<section id="education" class="education-section">
+
+    <p class="edu-top">EDUCATION</p>
+
+    <h2 class="edu-title">
+        Academic <span>Journey</span>
+    </h2>
+
+    <div class="edu-card">
+
+        <!-- BTECH -->
+        <div class="edu-item">
+            <div class="edu-icon">
+                <i class="ri-graduation-cap-fill"></i>
+            </div>
+
+            <div class="edu-details">
+                <h3>B.Tech in Artificial Intelligence & Machine Learning</h3>
+                <p>CMR Institute of Technology</p>
+                <p class="cgpa">CGPA: <span>6.66</span></p>
+            </div>
+
+            <div class="edu-year">2025</div>
+        </div>
+
+        <!-- INTERMEDIATE -->
+        <div class="edu-item">
+            <div class="edu-icon purple">
+                <i class="ri-medal-fill"></i>
+            </div>
+
+            <div class="edu-details">
+                <h3>Intermediate – MPC</h3>
+                <p>RDF VAPVJC</p>
+                <p class="cgpa">CGPA: <span>6.48</span></p>
+            </div>
+
+            <div class="edu-year">2021</div>
+        </div>
+
+        <!-- SSC -->
+        <div class="edu-item">
+            <div class="edu-icon purple">
+                <i class="ri-medal-fill"></i>
+            </div>
+
+            <div class="edu-details">
+                <h3>SSC</h3>
+                <p>St Savio High School</p>
+                <p class="cgpa">CGPA: <span>8.7</span></p>
+            </div>
+
+            <div class="edu-year">2019</div>
+        </div>
+
+    </div>
+
+</section>
+
+
+     <!-- SKILLS -->
+    <section class="skills-section">
+
+    <p class="skills-top">SKILLS</p>
+
+    <h2 class="skills-title">
+        My Design <span>Toolkit</span>
+    </h2>
+
+    <p class="skills-subtext">
+        A comprehensive set of design skills and tools to bring your ideas to life
+    </p>
+
+    <div class="skills-grid">
+
+        <div class="skill-card">
+            <div class="icon blue"><i class="ri-layout-4-fill"></i></div>
+            <p>UI Design</p>
+        </div>
+
+        <div class="skill-card">
+            <div class="icon purple"><i class="ri-group-fill"></i></div>
+            <p>UX Research</p>
+        </div>
+
+        <div class="skill-card">
+            <div class="icon orange"><i class="ri-pencil-ruler-2-fill"></i></div>
+            <p>Wireframing & Prototyping</p>
+        </div>
+
+        <div class="skill-card">
+            <div class="icon blue"><i class="ri-sparkling-fill"></i></div>
+            <p>Interaction Design</p>
+        </div>
+
+        <div class="skill-card">
+            <div class="icon pink"><i class="ri-figma-fill"></i></div>
+            <p>Figma</p>
+        </div>
+
+        <div class="skill-card">
+            <div class="icon cyan"><i class="ri-stack-fill"></i></div>
+            <p>FigJam</p>
+        </div>
+
+        <div class="skill-card">
+            <div class="icon yellow"><i class="ri-palette-fill"></i></div>
+            <p>Illustrator</p>
+        </div>
+
+        <div class="skill-card">
+            <div class="icon green"><i class="ri-smartphone-fill"></i></div>
+            <p>Canva</p>
+        </div>
+
+    </div>
+
+</section>
+
+    <!-- PROJECTS -->
+   <!-- REMIX ICONS + AOS (scroll animation) -->
+<link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+<link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+ <p class="about-top">Portfolio</p>
+
+    <h2 class="about-title">
+        My Recent <span>Projects</span>
+    </h2>
+
+    <div id="projects" class="projects-grid">
+
+        <!-- PROJECT 1 -->
+        <div class="project-card" data-aos="fade-up">
+            <div class="project-image">
+                <img src=PhonePe.jpg alt="PhonePe Clone">
+            </div>
+            <h3>PhonePe App Clone</h3>
+            <p>
+                A redesigned PhonePe interface focused on improving usability, navigation flow, 
+                and overall visual consistency. Built as a UI/UX case study to refine mobile wallet interactions.
+            </p>
+        </div>
+
+        <!-- PROJECT 2 -->
+        <div class="project-card" data-aos="fade-up" data-aos-delay="150">
+            <div class="project-image pink-bg">
+                <img src=BigBasket.jpg alt="BigBasket Clone">
+            </div>
+            <h3>BigBasket App Clone</h3>
+            <p>
+                A refreshed UI concept with improved product browsing and a clean visual hierarchy. 
+                Designed to enhance grocery shopping and reduce user friction.
+            </p>
+        </div>
+
+        <!-- PROJECT 3 -->
+        <div class="project-card" data-aos="fade-up" data-aos-delay="300">
+            <div class="project-image green-bg">
+                <img src=Grocery.jpg alt="Grocery UI">
+            </div>
+            <h3>Grocery App UI</h3>
+            <p>
+                A minimal and intuitive grocery shopping interface focusing on better product viewing 
+                and simplified user flow.
+            </p>
+        </div>
+
+        <!-- PROJECT 4 -->
+        <div class="project-card" data-aos="fade-up" data-aos-delay="450">
+            <div class="project-image blue-bg">
+                <img src=Medical_Study.jpg alt="Medical App">
+            </div>
+            <h3>Medical Case Study</h3>
+            <p>
+                A detailed UI/UX case study exploring consultation booking, medicine reminders, 
+                dashboard design and overall healthcare usability.
+            </p>
+        </div>
+
+        <!-- COMING SOON -->
+        <div class="project-card coming-soon" data-aos="fade-up" data-aos-delay="600">
+            <div class="project-image coming-bg">
+                <p class="soon-text">Coming Soon</p>
+            </div>
+            <h3>Myntra App UI</h3>
+            <p>
+                A complete redesign of the Myntra shopping experience with modern aesthetics and smooth user flows.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+<link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+
+<section class="services-section">
+
+    <p class="services-top">SERVICES</p>
+
+    <h2 class="services-title">
+        What I <span>Offer</span>
+    </h2>
+
+    <p class="services-subtext">
+        Comprehensive design services to help bring your vision to life
+    </p>
+
+    <div class="services-grid">
+
+        <!-- CARD 1 -->
+        <div class="service-card">
+            <div class="service-icon blue">
+                <i class="ri-palette-fill"></i>
+            </div>
+            <h3>UI Design</h3>
+            <p>
+                Creating beautiful and intuitive user interfaces that engage users 
+                and enhance their experience
+            </p>
+        </div>
+
+        <!-- CARD 2 -->
+        <div class="service-card">
+            <div class="service-icon purple">
+                <i class="ri-macbook-line"></i>
+            </div>
+            <h3>Web Design</h3>
+            <p>
+                Designing responsive and modern websites that look stunning on all 
+                devices and screen sizes
+            </p>
+        </div>
+
+        <!-- CARD 3 -->
+        <div class="service-card">
+            <div class="service-icon orange">
+                <i class="ri-pencil-fill"></i>
+            </div>
+            <h3>Graphic Designing</h3>
+            <p>
+                Crafting compelling visual content from logos to marketing materials 
+                that tell your brand story
+            </p>
+        </div>
+
+        <!-- CARD 4 -->
+        <div class="service-card">
+            <div class="service-icon green">
+                <i class="ri-sparkling-fill"></i>
+            </div>
+            <h3>Branding Services</h3>
+            <p>
+                Developing cohesive brand identities that resonate with your target 
+                audience and stand out
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- AOS Script -->
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>AOS.init();</script>
+
+<!-- AOS Animation Library -->
+<link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+<section class="achievements-section">
+<p class="edu-top">Achievements</p>
+
+    <h2 class="edu-title">
+        Recognitions & <span>Accomplishments</span>
+    </h2>
+
+    <div class="ach-container">
+
+        <!-- LEFT: Certificate -->
+        <div class="ach-card" data-aos="fade-right">
+            <img src=NSS_Certificate.jpg alt="NSS Certificate" class="ach-img">
+            <h3>NSS Outstanding Volunteer Award</h3>
+            <p>Recognized for exceptional contribution, leadership and dedication throughout my 4 years of NSS service.</p>
+        </div>
+
+        <!-- RIGHT: Stage Photo + Description -->
+        <div class="ach-card" data-aos="fade-left">
+            <img src=NSS_Receiving_Certificate.jpg alt="Receiving NSS Award" class="ach-img">
+
+            <h3>4 Years of NSS Service</h3>
+            <p>
+                Proudly served as an NSS volunteer for four years, actively participating in 
+                rural development camps, blood donation drives, cleanliness initiatives, 
+                health awareness programs, and multiple community-service events.  
+                <br><br>
+                My commitment to service and leadership led to this recognition during the 
+                Annual NSS Award Ceremony.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>AOS.init();</script>
+
+    <!-- CONTACT -->
+     
+   <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+
+<section id="contact" class="contact-section">
+
+    <!-- TOP TITLE -->
+    <p class="contact-top">CONTACT</p>
+
+    <h2 class="contact-title">Let's Work <span>Together</span></h2>
+    <p class="contact-subtext">
+        Have a project in mind? Let's discuss how I can help bring your ideas to life
+    </p>
+
+    <div class="contact-container">
+
+        <!-- LEFT: FORM -->
+        <form class="contact-form" action="https://formspree.io/f/mkgywevv" method="POST" >
+            <h3>Send a Message</h3>
+
+            <label>Your Name</label>
+            <input type="text" name="name" placeholder="Turpati-Pranit" required>
+
+            <label>Email Address</label>
+            <input type="email" name="email" placeholder="john@gmail.com" required>
+
+            <label>Message</label>
+            <textarea name="Message" placeholder="Tell me about your project..." required></textarea>
+
+            <button class="send-btn" type="submit">Send Message</button>
+        </form>
+
+        <!-- RIGHT: CONTACT INFO -->
+        <div class="contact-info">
+            <h3>Get in Touch</h3>
+            <p>
+                I'm currently looking for UI/UX Job opportunities, Internships and freelance projects.  
+                Feel free to reach out through any of these channels.
+            </p>
+
+            <div class="info-card">
+                <div class="icon-box"><i class="ri-phone-fill"></i></div>
+                <div>
+                    <p class="info-type">Phone</p>
+                    <p class="info-data">8369955973</p>
+                </div>
+            </div>
+
+            <div class="info-card">
+                <div class="icon-box"><i class="ri-mail-fill"></i></div>
+                <div>
+                    <p class="info-type">Email</p>
+                    <p class="info-data">thurpatipranith23@gmail.com</p>
+                </div>
+            </div>
+
+            <div class="info-card">
+                <div class="icon-box"><i class="ri-map-pin-fill"></i></div>
+                <div>
+                    <p class="info-type">Location</p>
+                    <p class="info-data">Mumbai, India</p>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+      
+    </section>
+  </main>
+
+  <footer class="footer">
+  <div class="footer-left">
+    <p> <b> © Turpati-Pranit - Designed & Built By Me.</b>.</p>
+  </div>
+
+  <div class="footer-right">
+    <a href="https://www.instagram.com/i__tp__23/?hl=en" class="icon">
+      <img src= https://cdn-icons-png.flaticon.com/128/1384/1384015.png alt="Instagram">
+    </a>
+    <a href="https://www.linkedin.com/in/turpati-pranit/" class="icon">
+      <img src=https://cdn-icons-png.flaticon.com/128/1384/1384014.png alt="LinkedIn">
+    </a>
+    <a href="thurpatipranith23@gmail.com" class="icon">
+      <img src=https://cdn-icons-png.flaticon.com/128/6244/6244710.png alt="Gmail">
+    </a>
+  </div>
+</footer>
+
+  </script>
+</body>
+</html>
